@@ -21,7 +21,7 @@
             <div class="product-info">
               <h3 class="product-name">{{ product.name }}</h3>
               <p class="product-desc">{{ product.description }}</p>
-              <router-link :to="product.link" class="btn btn-primary">
+              <router-link v-if="product.showLink" :to="product.link" class="btn btn-primary">
                 {{ t("home.learnMore") }}
               </router-link>
             </div>
@@ -47,6 +47,7 @@ export default {
         description: t("products.plcDesc"),
         image: new URL("@/image/banner1.jpg", import.meta.url).href,
         link: "/products/plc",
+        showLink: true,
       },
       {
         id: 2,
@@ -54,6 +55,7 @@ export default {
         description: t("products.sensorDesc"),
         image: new URL("@/image/banner2.jpg", import.meta.url).href,
         link: "/products/sensors",
+        showLink: true,
       },
       {
         id: 3,
@@ -61,6 +63,7 @@ export default {
         description: t("products.visionDesc"),
         image: new URL("@/image/banner3.jpg", import.meta.url).href,
         link: "/products/vision",
+        showLink: true,
       },
       {
         id: 4,
@@ -68,6 +71,7 @@ export default {
         description: t("products.hmiDesc"),
         image: new URL("@/image/banner4.jpg", import.meta.url).href,
         link: "/products/hmi",
+        showLink: false,
       },
       {
         id: 5,
@@ -75,6 +79,7 @@ export default {
         description: t("products.servoDesc"),
         image: new URL("@/image/banner5.png", import.meta.url).href,
         link: "/products/servo",
+        showLink: false,
       },
 
       {
@@ -83,6 +88,7 @@ export default {
         description: t("products.gatewayDesc"),
         image: new URL("@/image/banner6.jpg", import.meta.url).href,
         link: "/products/gateway",
+        showLink: false,
       },
     ];
     return { products, t };
