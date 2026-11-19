@@ -86,6 +86,7 @@ const faqGroups = computed(() => [
       { q: t("faq.q2"), a: t("faq.a2") },
       { q: t("faq.q3"), a: t("faq.a3") },
       { q: t("faq.q4"), a: t("faq.a4") },
+      { q: t("faq.q13"), a: t("faq.a13") },
     ],
   },
   {
@@ -125,6 +126,14 @@ const injectSchema = () => {
         acceptedAnswer: {
           "@type": "Answer",
           text: "Spray deposition (also called spray forming) is an advanced metal manufacturing process in which molten metal is atomized by high-pressure inert gas and the resulting droplets are deposited onto a substrate before fully solidifying. This produces materials with fine, uniform grain structure (20-50 microns) and no macroscopic segregation, resulting in superior mechanical properties compared to conventional casting.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Is spray forming the same process as binder jetting?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "No. Spray deposition (spray forming) forms a billet by depositing molten metal droplets. Binder jetting forms a part by using a binder to join powder particles. They are different forming processes.",
         },
       },
       {

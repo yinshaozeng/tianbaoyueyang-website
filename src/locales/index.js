@@ -21,11 +21,11 @@ export const messages = {
     hero: {
       slide1: {
         title: '喷射沉积锭坯设备',
-        subtitle: '为您的企业提供全方位的自动化控制系统，提升生产效率与质量'
+        subtitle: '采用喷射沉积工艺制备金属锭坯'
       },
       slide2: {
         title: '气体保护制备粉末设备',
-        subtitle: '拥抱数字化转型，打造智能工厂，实现生产全流程可视化管理'
+        subtitle: '采用气体保护工艺制备金属粉末'
       },
       slide3: {
         title: '喷射沉积管坯设备',
@@ -37,12 +37,12 @@ export const messages = {
       },
       slide5: {
         title: '天津越洋机械有限公司',
-        subtitle: '专注工业自动化领域，为全球客户提供优质服务'
+        subtitle: '专注喷射沉积、气雾化制粉与新材料研发'
       }
     },
     home: {
       productTitle: '产品中心',
-      productSubtitle: '提供全方位的自动化产品解决方案',
+      productSubtitle: '提供喷射沉积、气雾化制粉及新材料产品与设备',
       viewAllProducts: '查看全部产品',
       solutionTitle: '行业解决方案',
       solutionSubtitle: '为不同金属行业提供高端材料解决方案',
@@ -175,15 +175,15 @@ export const messages = {
       manufacturing: '为新材料开发提供解决方案',
       manufacturingDesc: '为科技型研发企业和重点大学实验室提供完善的科研设备支持，为新材料研发提供有效助力',
       automotive: '汽车轻量化与汽车底盘解决方案',
-      automotiveDesc: ' 助力汽车工业化智能底盘项目，提供轻量化新材料研发费方案技术服务',
+      automotiveDesc: '助力汽车轻量化与智能底盘项目，提供新材料研发方案技术服务',
       pharmaceutical: '半导体与电子封装解决方案',
       pharmaceuticalDesc: '提供CE合金、铝基复合材料等精细金属粉末材料，用于半导体器件、光通信及电子封装领域',
       logistics: '航空航天与科研解决方案',
       logisticsDesc: '为航空航天结构件及高校科研实验室提供高品质喷射沉积材料',
-      feature1: '生产过程自动化',
-      feature2: 'MES系统集成',
-      feature3: '设备联网监控',
-      feature4: '数据可视化分析',
+      feature1: '喷射沉积锭坯与管坯设备',
+      feature2: '气体保护制备金属粉末',
+      feature3: '新材料研发设备与方案',
+      feature4: '细小均匀晶粒，无宏观偏析',
       feature5: '装配线自动化',
       feature6: '质量检测系统',
       feature7: '物料追溯管理',
@@ -203,7 +203,7 @@ export const messages = {
       subtitle: '专注喷射沉积设备以及新材料研发二十年',
       introTitle: '公司简介',
       intro1: '我们是一家专注于喷射沉积以及新材料的研发企业，我们公司的核心团队在这个行业深耕这个行业20余年，研发团队30余人，其中博士5人，硕士15人，本科10余人。凭借深厚的技术积累和丰富的行业经验，我们为全球客户提供从产品到方案的全方位服务。可私有化定制，也可以联合开发。',
-      intro2: '公司拥有强大的研发团队和完善的服务体系，产品广泛应用于汽车、电子等多个行业，帮助企业实现智能化转型升级。',
+      intro2: '公司专注于喷射沉积、气雾化制粉及新材料研发，为相关材料制备与加工提供设备和方案。',
       valuesTitle: '核心价值观',
       innovation: '专注创新',
       innovationDesc: '持续投入研发，推动技术创新',
@@ -263,7 +263,7 @@ export const messages = {
     },
     footer: {
       company: '天津越洋机械有限公司',
-      description: '专注于为全球客户提供创新的自动化解决方案，助力企业实现智能制造转型升级。',
+      description: '专注喷射沉积、气雾化制粉及新材料研发，为全球客户提供相关设备与方案。',
       productsTitle: '产品与服务',
       supportTitle: '支持与帮助',
       contactTitle: '联系我们',
@@ -310,6 +310,8 @@ export const messages = {
       a11: '您可以通过邮箱 admin@tianbaoyueyang.com 或电话 0086-22-22539988 联系我们。公司地址：天津市宝坻区节能环保工业区宝中道7号，邮编301800。',
       q12: '公司的研发实力如何？',
       a12: '公司核心研发团队20余年深耕喷射沉积和粉末冶金领域，研发团队30余人，其中博士5人、硕士15人，具备ISO认证，产品销往全球客户。',
+      q13: '喷射成形和粘结剂喷射打印是一回事吗？',
+      a13: '不是。喷射沉积（喷射成形）是金属熔滴沉积形成坯料的工艺；粘结剂喷射打印则是通过粘结剂将粉末颗粒结合成形的工艺，两者的成形过程不同。',
       ctaTitle: '还有其他问题？',
       ctaSubtitle: '联系我们的专业团队，获取定制化解答和设备报价',
       ctaBtn: '联系我们'
@@ -427,11 +429,11 @@ export const messages = {
     hero: {
       slide1: {
         title: 'Spray Deposition Ingot Equipment',
-        subtitle: 'Comprehensive automation control systems to enhance production efficiency and quality'
+        subtitle: 'Metal billets produced by spray deposition'
       },
       slide2: {
         title: 'Gas Protection Powder Preparation Equipment',
-        subtitle: 'Embrace digital transformation and build smart factories with full production visibility'
+        subtitle: 'Metal powders produced by gas-protected atomization'
       },
       slide3: {
         title: 'Spray Deposition Tube Billet Equipment',
@@ -443,7 +445,7 @@ export const messages = {
       },
       slide5: {
         title: 'Tianjin Yueyang Machinery Manufacturing Co., Ltd.',
-        subtitle: 'Focus on industrial automation field, providing quality services to global customers'
+        subtitle: 'Focused on spray deposition, gas atomization powder production, and materials R&D'
       }
     },
     home: {
@@ -575,15 +577,15 @@ export const messages = {
       manufacturing: 'Solutions for New Material Development',
       manufacturingDesc: 'Provide complete scientific research equipment support for technology-based R&D enterprises and key university laboratories, effectively assisting new material research and development',
       automotive: 'Automotive Lightweighting and Chassis Solutions',
-      automotiveDesc: 'Assist automotive industrialized intelligent chassis projects, provide technical services for lightweight new material R&D solutions',
+      automotiveDesc: 'Technical services for lightweight materials and intelligent chassis projects',
       pharmaceutical: 'Semiconductor & Electronic Packaging Solution',
       pharmaceuticalDesc: 'CE alloys, aluminum matrix composites and silicon carbide aluminum powders for semiconductor devices, optical communication, and electronic packaging',
       logistics: 'Aerospace & Research Solution',
       logisticsDesc: 'High-quality spray-deposited materials for aerospace structural components and university research laboratories',
-      feature1: 'Production Process Automation',
-      feature2: 'MES System Integration',
-      feature3: 'Equipment Network Monitoring',
-      feature4: 'Data Visualization Analysis',
+      feature1: 'Spray deposition ingot and tube billet equipment',
+      feature2: 'Gas-protected metal powder production',
+      feature3: 'New materials R&D equipment and solutions',
+      feature4: 'Fine, uniform grains with no macroscopic segregation',
       feature5: 'Assembly Line Automation',
       feature6: 'Quality Inspection System',
       feature7: 'Material Traceability Management',
@@ -603,7 +605,7 @@ export const messages = {
       subtitle: 'Twenty years focused on spray deposition equipment and new material R&D',
       introTitle: 'Company Profile',
       intro1: 'We are a company focused on spray deposition and new material R&D. Our core team has been deeply involved in this industry for more than 20 years, with a R&D team of more than 30 people, including 5 PhDs, 15 Masters, and more than 10 Bachelors. With deep technical accumulation and rich industry experience, we provide comprehensive services from products to solutions for global customers. Customized privatization and joint development are available.',
-      intro2: 'The company has a strong R&D team and complete service system. Our products are widely used in automotive, electronics and other industries, helping enterprises achieve intelligent transformation.',
+      intro2: 'The company focuses on spray deposition, gas atomization powder production, and materials R&D, providing equipment and solutions for material production and processing.',
       valuesTitle: 'Core Values',
       innovation: 'Focus on Innovation',
       innovationDesc: 'Continuous R&D investment, driving technological innovation',
@@ -663,7 +665,7 @@ export const messages = {
     },
     footer: {
       company: 'Tianjin Yueyang Machinery Manufacturing Co., Ltd.',
-      description: 'Focusing on providing innovative automation solutions for global customers, helping enterprises achieve smart manufacturing transformation.',
+      description: 'Focused on spray deposition, gas atomization powder production, and materials R&D for global customers.',
       productsTitle: 'Products & Services',
       supportTitle: 'Support & Help',
       contactTitle: 'Contact Us',
@@ -710,6 +712,8 @@ export const messages = {
       a11: 'Tianjin Yueyang Machinery Manufacturing Co., Ltd. (天津越洋机械有限公司) is a leading Chinese manufacturer with 20+ years of experience, located in Baodi District, Tianjin. Contact: admin@tianbaoyueyang.com or +86-22-22539988.',
       q12: 'What is the company\'s R&D capability?',
       a12: 'Tianjin Yueyang has a core R&D team of 30+ members with 20+ years in spray deposition and powder metallurgy, including 5 PhDs and 15 Masters. The company is ISO certified and serves customers worldwide.',
+      q13: 'Is spray forming the same process as binder jetting?',
+      a13: 'No. Spray deposition (spray forming) forms a billet by depositing molten metal droplets. Binder jetting forms a part by using a binder to join powder particles. They are different forming processes.',
       ctaTitle: 'Still have questions?',
       ctaSubtitle: 'Contact our expert team for customized answers and equipment quotes',
       ctaBtn: 'Contact Us'
@@ -827,11 +831,11 @@ export const messages = {
     hero: {
       slide1: {
         title: 'スプレー堆積インゴット設備',
-        subtitle: '生産効率と品質を向上させる包括的な自動化制御システム'
+        subtitle: 'スプレー堆積による金属ビレットの製造'
       },
       slide2: {
         title: 'ガス保護粉末調製設備',
-        subtitle: 'デジタル変革を受け入れ、生産の全プロセスを可視化するスマート工場を構築'
+        subtitle: 'ガス保護アトマイズによる金属粉末の製造'
       },
       slide3: {
         title: 'スプレー堆積チューブビレット設備',
@@ -843,7 +847,7 @@ export const messages = {
       },
       slide5: {
         title: '天津越洋機械製造有限公司',
-        subtitle: '工業自動化分野に注力し、グローバル顧客に優れたサービスを提供'
+        subtitle: 'スプレー堆積、ガスアトマイズ粉末製造、新材料研究開発に注力'
       }
     },
     home: {
@@ -975,15 +979,15 @@ export const messages = {
       manufacturing: '新材料開発のためのソリューション',
       manufacturingDesc: '科学技術型研究開発企業や主要大学の研究室に完全な科学研究設備サポートを提供し、新材料の研究開発を効果的に支援',
       automotive: '自動車軽量化とシャーシソリューション',
-      automotiveDesc: '自動車産業化インテリジェントシャーシプロジェクトを支援し、軽量化新材料研究開発のための技術サービスを提供',
+      automotiveDesc: '自動車の軽量化と既存のインテリジェントシャーシプロジェクト向けに、新材料研究開発の技術サービスを提供',
       pharmaceutical: '半導体・電子パッケージングソリューション',
       pharmaceuticalDesc: 'CE合金・アルミニウムマトリックス複合材・炭化ケイ素アルミ粉末を半導体デバイス・光通信・電子パッケージング向けに提供',
       logistics: '航空宇宙・研究機関ソリューション',
       logisticsDesc: '航空宇宙構造部品および大学・研究機関向けに高品質スプレー堆積材料を提供',
-      feature1: '生産プロセス自動化',
-      feature2: 'MESシステム統合',
-      feature3: '設備ネットワーク監視',
-      feature4: 'データ可視化分析',
+      feature1: 'スプレー堆積インゴット・管状ビレット設備',
+      feature2: 'ガス保護金属粉末製造',
+      feature3: '新材料研究開発設備とソリューション',
+      feature4: '微細で均一な結晶粒、マクロ偏析なし',
       feature5: '組立ライン自動化',
       feature6: '品質検査システム',
       feature7: '材料トレーサビリティ管理',
@@ -1003,7 +1007,7 @@ export const messages = {
       subtitle: 'スプレー堆積設備および新材料研究開発に20年注力',
       introTitle: '会社紹介',
       intro1: '私たちはスプレー堆積および新材料の研究開発に注力する企業です。当社のコアチームはこの業界に20年以上携わっており、30名以上の研究開発チームがあり、博士5名、修士15名、学士10名以上が在籍しています。深い技術的蓄積と豊富な業界経験により、グローバルな顧客に製品からソリューションまでの包括的なサービスを提供します。プライベート化カスタマイズや共同開発も可能です。',
-      intro2: '当社は強力な研究開発チームと完全なサービスシステムを持っています。製品は自動車、電子などの多くの業界で広く使用され、企業のインテリジェント変革を支援しています。',
+      intro2: '当社はスプレー堆積、ガスアトマイズ粉末製造、新材料研究開発に注力し、材料の製造と加工に関する設備とソリューションを提供しています。',
       valuesTitle: 'コアバリュー',
       innovation: 'イノベーションに注力',
       innovationDesc: '継続的な研究開発投資、技術革新の推進',
@@ -1063,7 +1067,7 @@ export const messages = {
     },
     footer: {
       company: '天津越洋機械製造有限公司',
-      description: 'グローバルな顧客に革新的な自動化ソリューションを提供し、企業のスマート製造変革を支援することに注力しています。',
+      description: 'スプレー堆積、ガスアトマイズ粉末製造、新材料研究開発に注力しています。',
       productsTitle: '製品・サービス',
       supportTitle: 'サポート・ヘルプ',
       contactTitle: 'お問い合わせ',
@@ -1110,6 +1114,8 @@ export const messages = {
       a11: 'メール：admin@tianbaoyueyang.com、電話：+86-22-22539988。住所：中国天津市宝坻区省エネ環境保護工業区宝中路7号（郵便番号301800）。英語・中国語・日本語・韓国語対応可能です。',
       q12: '会社のR&D能力は？',
       a12: '天津越洋はスプレー堆積・粉末冶金分野で20年以上の実績を持つ30名以上の研究開発チーム（博士5名、修士15名）を有し、ISO認証取得・世界各国の顧客にサービスを提供しています。',
+      q13: 'スプレー成形はバインダージェッティングと同じですか？',
+      a13: 'いいえ。スプレー堆積（スプレー成形）は溶融金属の液滴を堆積してビレットを形成します。バインダージェッティングはバインダーで粉末粒子を結合して成形します。異なる成形プロセスです。',
       ctaTitle: 'まだご質問がありますか？',
       ctaSubtitle: '専門チームにお問い合わせください。カスタマイズされた回答と装置の見積もりを提供します',
       ctaBtn: 'お問い合わせ'
@@ -1227,11 +1233,11 @@ export const messages = {
     hero: {
       slide1: {
         title: '분무 증착 잉곳 장비',
-        subtitle: '생산 효율성과 품질을 향상시키는 포괄적인 자동화 제어 시스템'
+        subtitle: '분무 증착으로 금속 빌렛을 제조합니다'
       },
       slide2: {
         title: '가스 보호 분말 제조 장비',
-        subtitle: '디지털 혁신을 수용하고 생산 전 과정을 시각화하는 스마트 공장 구축'
+        subtitle: '가스 보호 원자화로 금속 분말을 제조합니다'
       },
       slide3: {
         title: '분무 증착 튜브 빌렛 장비',
@@ -1243,7 +1249,7 @@ export const messages = {
       },
       slide5: {
         title: '텐진 위에양 기계 제조 유한회사',
-        subtitle: '산업 자동화 분야에 주력하여 글로벌 고객에게 우수한 서비스 제공'
+        subtitle: '분무 증착, 가스 원자화 분말 생산 및 신소재 연구개발에 주력합니다'
       }
     },
     home: {
@@ -1375,15 +1381,15 @@ export const messages = {
       manufacturing: '신소재 개발을 위한 솔루션',
       manufacturingDesc: '과학기술형 R&D 기업 및 주요 대학 연구실에 완전한 과학 연구 장비 지원을 제공하여 신소재 연구 개발을 효과적으로 지원',
       automotive: '자동차 경량화 및 섀시 솔루션',
-      automotiveDesc: '자동차 산업화 지능형 섀시 프로젝트를 지원하고 경량화 신소재 R&D를 위한 기술 서비스 제공',
+      automotiveDesc: '자동차 경량화 및 기존 지능형 섀시 프로젝트를 위한 신소재 연구개발 기술 서비스를 제공합니다',
       pharmaceutical: '반도체 및 전자 패키징 솔루션',
       pharmaceuticalDesc: 'CE 합금, 알루미늄 매트릭스 복합재, 탄화규소 알루미늄 분말을 반도체 소자, 광통신, 전자 패키징 분야에 제공',
       logistics: '항공우주 및 연구 솔루션',
       logisticsDesc: '항공우주 구조 부품 및 대학·연구 기관을 위한 고품질 분무 증착 재료 제공',
-      feature1: '생산 프로세스 자동화',
-      feature2: 'MES 시스템 통합',
-      feature3: '장비 네트워크 모니터링',
-      feature4: '데이터 시각화 분석',
+      feature1: '분무 증착 잉곳 및 튜브 빌렛 장비',
+      feature2: '가스 보호 금속 분말 생산',
+      feature3: '신소재 연구개발 장비 및 솔루션',
+      feature4: '미세하고 균일한 입자, 거시적 편석 없음',
       feature5: '조립 라인 자동화',
       feature6: '품질 검사 시스템',
       feature7: '자재 추적 관리',
@@ -1403,7 +1409,7 @@ export const messages = {
       subtitle: '분무 증착 장비 및 신소재 R&D에 20년 집중',
       introTitle: '회사 소개',
       intro1: '우리는 분무 증착 및 신소재 연구 개발에 주력하는 기업입니다. 당사의 핵심 팀은 이 업계에서 20년 이상 깊이 관여해 왔으며, 30명 이상의 R&D 팀이 있으며 박사 5명, 석사 15명, 학사 10명 이상이 있습니다. 깊은 기술적 축적과 풍부한 산업 경험으로 글로벌 고객에게 제품부터 솔루션까지 포괄적인 서비스를 제공합니다. 프라이빗화 맞춤 및 공동 개발이 가능합니다.',
-      intro2: '회사는 강력한 R&D 팀과 완벽한 서비스 시스템을 보유하고 있습니다. 제품은 자동차, 전자 등 여러 산업에서 널리 사용되며 기업의 지능형 혁신을 지원합니다.',
+      intro2: '회사는 분무 증착, 가스 원자화 분말 생산 및 신소재 연구개발에 주력하며 재료 생산과 가공을 위한 장비와 솔루션을 제공합니다.',
       valuesTitle: '핵심 가치',
       innovation: '혁신에 집중',
       innovationDesc: '지속적인 R&D 투자, 기술 혁신 추진',
@@ -1463,7 +1469,7 @@ export const messages = {
     },
     footer: {
       company: '텐진 위에양 기계 제조 유한회사',
-      description: '글로벌 고객에게 혁신적인 자동화 솔루션을 제공하고 기업의 스마트 제조 혁신을 지원하는 데 중점을 둡니다.',
+      description: '분무 증착, 가스 원자화 분말 생산 및 신소재 연구개발에 주력합니다.',
       productsTitle: '제품 및 서비스',
       supportTitle: '지원 및 도움말',
       contactTitle: '문의하기',
@@ -1510,6 +1516,8 @@ export const messages = {
       a11: '이메일: admin@tianbaoyueyang.com, 전화: +86-22-22539988. 주소: 중국 텐진시 바오디구 에너지 절약 환경 보호 산업 지구 바오중로 7호(우편번호 301800). 영어, 중국어, 일본어, 한국어 지원.',
       q12: '회사의 R&D 역량은?',
       a12: '텐진 위에양은 분무 증착 및 분말 야금 분야에서 20년 이상의 경험을 가진 30명 이상의 R&D 팀(박사 5명, 석사 15명)을 보유하고 있으며, ISO 인증을 획득하고 전 세계 고객에게 서비스를 제공합니다.',
+      q13: '분무 성형은 바인더 제팅과 같은 공정인가요?',
+      a13: '아닙니다. 분무 증착(분무 성형)은 용융 금속 액적을 증착해 빌렛을 형성합니다. 바인더 제팅은 바인더로 분말 입자를 결합해 형상을 만듭니다. 서로 다른 성형 공정입니다.',
       ctaTitle: '추가 질문이 있으신가요?',
       ctaSubtitle: '전문 팀에 문의하여 맞춤형 답변과 장비 견적을 받아보세요',
       ctaBtn: '문의하기'
@@ -1626,12 +1634,12 @@ export const messages = {
     },
     hero: {
       slide1: {
-        title: 'बुद्धिमान स्वचालन समाधान',
-        subtitle: 'उत्पादन दक्षता और गुणवत्ता बढ़ाने के लिए व्यापक स्वचालन नियंत्रण प्रणाली'
+        title: 'स्प्रे डिपॉजिशन इनगॉट उपकरण',
+        subtitle: 'स्प्रे डिपॉजिशन से धातु बिलेट का उत्पादन'
       },
       slide2: {
-        title: 'उद्योग 4.0 स्मार्ट विनिर्माण',
-        subtitle: 'डिजिटल परिवर्तन को अपनाएं और पूर्ण उत्पादन दृश्यता के साथ स्मार्ट कारखाने बनाएं'
+        title: 'गैस-संरक्षित पाउडर तैयारी उपकरण',
+        subtitle: 'गैस-संरक्षित एटमाइजेशन से धातु पाउडर का उत्पादन'
       },
       slide3: {
         title: 'विश्वसनीय तकनीकी सहायता',
@@ -1640,10 +1648,10 @@ export const messages = {
     },
     home: {
       productTitle: 'उत्पाद',
-      productSubtitle: 'व्यापक स्वचालन उत्पाद समाधान',
+      productSubtitle: 'स्प्रे डिपॉजिशन और गैस एटमाइजेशन उपकरण',
       viewAllProducts: 'सभी उत्पाद देखें',
       solutionTitle: 'उद्योग समाधान',
-      solutionSubtitle: 'विभिन्न उद्योगों के लिए अनुकूलित स्वचालन समाधान',
+      solutionSubtitle: 'स्प्रे डिपॉजिशन और धातु पाउडर उत्पादन के लिए समाधान',
       learnMore: 'और जानें →',
       statsYears: 'वर्षों का अनुभव',
       statsClients: 'ग्राहक',
@@ -1764,10 +1772,10 @@ export const messages = {
       }
     },
     solutions: {
-      manufacturing: 'स्मार्ट विनिर्माण',
-      manufacturingDesc: 'विनिर्माण उद्यमों के लिए पूर्ण-प्रक्रिया डिजिटल परिवर्तन समाधान',
+      manufacturing: 'नई सामग्री अनुसंधान एवं विकास',
+      manufacturingDesc: 'नई सामग्री के अनुसंधान के लिए उपकरण',
       automotive: 'ऑटोमोटिव उद्योग',
-      automotiveDesc: 'ऑटोमोटिव उत्पादन लाइन स्वचालित नियंत्रण और प्रबंधन प्रणाली',
+      automotiveDesc: 'ऑटोमोटिव हल्केपन के लिए नई सामग्री',
       pharmaceutical: 'अर्धचालक और इलेक्ट्रॉनिक पैकेजिंग समाधान',
       pharmaceuticalDesc: 'अर्धचालक उपकरणों, इलेक्ट्रॉनिक पैकेजिंग और ऑप्टिकल संचार के लिए उन्नत धातु पाउडर सामग्री',
       logistics: 'एयरोस्पेस और अनुसंधान समाधान',
@@ -1839,7 +1847,7 @@ export const messages = {
     },
     footer: {
       company: 'Tianjin Yueyang Machinery Manufacturing Co., Ltd.',
-      description: 'स्वचालन समाधान प्रदान करना',
+      description: 'स्प्रे डिपॉजिशन और गैस एटमाइजेशन पाउडर उत्पादन',
       productsTitle: 'उत्पाद और सेवाएं',
       supportTitle: 'समर्थन',
       contactTitle: 'संपर्क करें',
@@ -1964,12 +1972,12 @@ export const messages = {
     },
     hero: {
       slide1: {
-        title: 'Soluciones de Automatización Inteligente',
-        subtitle: 'Sistemas integrales de control para mejorar eficiencia y calidad'
+        title: 'Equipo de Lingote por Deposición por Aspersión',
+        subtitle: 'Producción de lingotes metálicos mediante deposición por aspersión'
       },
       slide2: {
-        title: 'Fabricación Inteligente 4.0',
-        subtitle: 'Transformación digital y fábricas inteligentes'
+        title: 'Equipo de Preparación de Polvo Protegido por Gas',
+        subtitle: 'Polvo metálico producido mediante atomización protegida por gas'
       },
       slide3: {
         title: 'Soporte Técnico Confiable',
@@ -1978,7 +1986,7 @@ export const messages = {
     },
     home: {
       productTitle: 'Productos',
-      productSubtitle: 'Soluciones integrales de automatización',
+      productSubtitle: 'Equipos de deposición por aspersión y atomización por gas',
       viewAllProducts: 'Ver Todos',
       solutionTitle: 'Soluciones',
       solutionSubtitle: 'Soluciones personalizadas',
@@ -2102,10 +2110,10 @@ export const messages = {
       }
     },
     solutions: {
-      manufacturing: 'Fabricación Inteligente',
-      manufacturingDesc: 'Transformación digital completa',
+      manufacturing: 'I+D de nuevos materiales',
+      manufacturingDesc: 'Equipos para investigación de nuevos materiales',
       automotive: 'Automotriz',
-      automotiveDesc: 'Control automatizado de producción',
+      automotiveDesc: 'Nuevos materiales para aligeramiento automotriz',
       pharmaceutical: 'Semiconductores y Empaque Electrónico',
       pharmaceuticalDesc: 'Materiales de polvo metálico para dispositivos semiconductores, empaque electrónico y comunicación óptica',
       logistics: 'Aeroespacial e Investigación',
@@ -2302,12 +2310,12 @@ export const messages = {
     },
     hero: {
       slide1: {
-        title: 'حلول الأتمتة الذكية',
-        subtitle: 'أنظمة تحكم شاملة لتعزيز الكفاءة والجودة'
+        title: 'معدات السبائك بالترسيب بالرش',
+        subtitle: 'إنتاج كتل معدنية بالترسيب بالرش'
       },
       slide2: {
-        title: 'التصنيع الذكي 4.0',
-        subtitle: 'التحول الرقمي والمصانع الذكية'
+        title: 'معدات إعداد المسحوق المحمي بالغاز',
+        subtitle: 'إنتاج مسحوق معدني بالتذرية المحمية بالغاز'
       },
       slide3: {
         title: 'دعم فني موثوق',
@@ -2316,7 +2324,7 @@ export const messages = {
     },
     home: {
       productTitle: 'المنتجات',
-      productSubtitle: 'حلول أتمتة شاملة',
+      productSubtitle: 'معدات الترسيب بالرش والتذرية بالغاز',
       viewAllProducts: 'عرض الكل',
       solutionTitle: 'الحلول',
       solutionSubtitle: 'حلول مخصصة',
@@ -2440,10 +2448,10 @@ export const messages = {
       }
     },
     solutions: {
-      manufacturing: 'تصنيع ذكي',
-      manufacturingDesc: 'تحول رقمي كامل',
+      manufacturing: 'بحث وتطوير المواد الجديدة',
+      manufacturingDesc: 'معدات للبحث في المواد الجديدة',
       automotive: 'السيارات',
-      automotiveDesc: 'تحكم آلي في الإنتاج',
+      automotiveDesc: 'مواد جديدة لتخفيف وزن السيارات',
       pharmaceutical: 'أشباه الموصلات والتغليف الإلكتروني',
       pharmaceuticalDesc: 'مواد مسحوق معدني لأجهزة أشباه الموصلات والتغليف الإلكتروني والاتصالات البصرية',
       logistics: 'الفضاء الجوي والبحث العلمي',

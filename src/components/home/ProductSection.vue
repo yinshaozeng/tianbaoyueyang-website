@@ -101,7 +101,7 @@ export default {
         image: new URL("@/image/banner4.jpg", import.meta.url).href,
         tags: ["高清显示", "触控灵敏", "多功能"],
         link: "/products/hmi",
-        showLink: false,
+        showLink: true,
       },
       {
         id: 5,
@@ -110,7 +110,7 @@ export default {
         image: new URL("@/image/banner5.png", import.meta.url).href,
         tags: ["高精度", "高速度", "低噪音"],
         link: "/products/servo",
-        showLink: false,
+        showLink: true,
       },
       {
         id: 6,
@@ -119,7 +119,7 @@ export default {
         image: new URL("@/image/banner6.jpg", import.meta.url).href,
         tags: ["物联网", "边缘计算", "多协议"],
         link: "/products/gateway",
-        showLink: false,
+        showLink: true,
       },
     ]);
 

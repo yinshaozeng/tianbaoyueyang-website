@@ -27,15 +27,14 @@ const routes = [
       title: '首页 - 天津越洋机械有限公司'
     }
   },
-  // {
-  //   path: '/products',
-  //   name: 'products',
-  //   // 路由懒加载 - 只在访问时才加载组件
-  //   component: () => import('@/views/Products.vue'),
-  //   meta: {
-  //     title: '产品中心 - 企业自动化解决方案'
-  //   }
-  // },
+  {
+    path: '/products',
+    name: 'products',
+    component: () => import('@/views/Products.vue'),
+    meta: {
+      title: '产品中心 - 天津越洋机械有限公司'
+    }
+  },
   {
     path: '/products/:type',
     name: 'productDetail',

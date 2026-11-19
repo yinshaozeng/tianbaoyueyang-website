@@ -11,7 +11,7 @@
         <router-link to="/" class="logo">
           <img
             src="@/image/imagesthree.jpg"
-            alt="企业自动化"
+            alt="天津越洋机械有限公司"
             class="logo-image"
           />
         </router-link>
