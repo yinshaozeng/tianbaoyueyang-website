@@ -251,6 +251,12 @@ export default {
         const result = await sendEmail(formData);
 
         if (result.success) {
+          if (typeof window.gtag === "function") {
+            window.gtag("event", "conversion", {
+              send_to: "AW-18590916818/ch-4CPCFrr4dENLB66BF",
+            });
+          }
+
           // 发送成功
           submitStatus.value = "success";
           submitMessage.value = t("contact.success");
