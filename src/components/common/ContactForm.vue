@@ -129,6 +129,7 @@
       <div class="form-group">
         <label for="subject" class="form-label">
           {{ t("contact.subject") }}
+          <span class="required">{{ t("contact.required") }}</span>
         </label>
         <input
           type="text"
@@ -140,7 +141,7 @@
           :disabled="loading"
         />
         <span v-if="errors.subject" class="error-message">
-          {{ errors.subject }}
+          {{ t("contact.errorSubject") }}
         </span>
       </div>
 
@@ -148,6 +149,7 @@
       <div class="form-group">
         <label for="message" class="form-label">
           {{ t("contact.message") }}
+          <span class="required">{{ t("contact.required") }}</span>
         </label>
         <textarea
           id="message"
@@ -159,7 +161,7 @@
           :disabled="loading"
         ></textarea>
         <span v-if="errors.message" class="error-message">
-          {{ errors.message }}
+          {{ t("contact.errorMessage") }}
         </span>
       </div>
 

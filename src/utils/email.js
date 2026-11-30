@@ -121,9 +121,15 @@ export function validateForm(formData) {
     errors.phone = '请输入电话号码'
   }
 
-  // 主题 - 非必填，不验证
+  // 验证主题
+  if (!formData.subject || formData.subject.trim().length === 0) {
+    errors.subject = '请输入主题'
+  }
 
-  // 留言 - 非必填，不验证
+  // 验证留言
+  if (!formData.message || formData.message.trim().length === 0) {
+    errors.message = '请输入留言'
+  }
 
   return {
     isValid: Object.keys(errors).length === 0,
